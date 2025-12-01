@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STELLAR FORGE T-Shirt 상세</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background-color: #0d0d1a;
+            color: #e0e0f0;
+            line-height: 1.7;
+            font-size: 16px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .header-link {
+            display: inline-block;
+            margin-bottom: 30px;
+            padding: 10px 20px;
+            background-color: #2a2a4a;
+            border-radius: 8px;
+            color: #a46dff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .header-link:hover {
+            background-color: #6a059b;
+            color: #ffcc00;
+        }
+
+        .detail-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #1a1a2e;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 50px rgba(164, 109, 255, 0.6);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .media-section { flex: 1 1 45%; min-width: 300px; text-align: center; }
+        .info-section  { flex: 1 1 45%; min-width: 300px; text-align: left; }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.8em;
+            color: #f7e8a9;
+            margin-bottom: 15px;
+            text-shadow: 0 0 10px rgba(247, 232, 169, 0.5);
+            width: 100%;
+        }
+
+        .image-wrapper {
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.6);
+        }
+        .image-wrapper img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            display: block;
+        }
+
+        .stage-title {
+            color: #a46dff;
+            font-size: 1.4em;
+            font-weight: 700;
+            border-bottom: 2px solid #3d3a6e;
+            padding-bottom: 6px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .stage-box {
+            background-color: #2a2a4a;
+            padding: 18px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+        .stage-box:hover { background-color: #373764; }
+
+        .stage-box h3 {
+            font-size: 1.2em;
+            margin-bottom: 8px;
+            color: #ffcc66;
+            font-weight: 700;
+        }
+
+        .stage-box p {
+            color: #dcd8e8;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+
+        .highlight-gold   { color: #ffdd88; font-weight: 700; }
+        .highlight-orange { color: #ff9b5a; font-weight: 700; }
+        .highlight-cyan   { color: #7fffe0; font-weight: 700; }
+        .highlight-blue   { color: #8fb4ff; font-weight: 700; }
+
+        .sub-message {
+            color: #dcd8e8;
+            margin-bottom: 18px;
+            font-size: 0.95em;
+        }
+
+        .final-slogan {
+            margin-top: 25px;
+            font-family: 'Cinzel', serif;
+            font-size: 1.6em;
+            color: #7fffe0;
+            font-weight: 800;
+            text-shadow: 0 0 10px rgba(127,255,224,0.5);
+            text-align: center;
+            border-top: 2px solid #3d3a6e;
+            padding-top: 15px;
+        }
+
+        .buy-button {
+            width: 100%;
+            background-color: #5dcf8e;
+            color: #0d0d1a;
+            padding: 16px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1.2em;
+            font-weight: 700;
+            transition: 0.3s;
+            margin-top: 15px;
+        }
+        .buy-button:hover { background-color: #7fffe0; }
+
+        @media (max-width: 768px) {
+            .detail-container { flex-direction: column; padding: 20px; }
+            h1 { font-size: 2.2em; }
+        }
+    </style>
+</head>
+
+<body>
+    <a href="index.html" class="header-link"><i class="fas fa-home"></i> Star Dust Shop 메인으로 돌아가기</a>
+
+    <div class="detail-container">
+        <h1>STELLAR FORGE T-Shirt</h1>
+
+        <!-- 이미지 영역 -->
+        <div class="media-section">
+            <div class="image-wrapper">
+                <img src="stellar_forge_tshirt.jpg" alt="STELLAR FORGE 티셔츠 이미지">
+            </div>
+            <button class="buy-button">STELLAR FORGE T-Shirt ₩ 30,000 구매하기</button>
+        </div>
+
+        <!-- 텍스트 영역 -->
+        <div class="info-section">
+            <h2 class="stage-title"><i class="fas fa-meteor"></i> FUSED IN STARS, FORGED IN SUPERNOVAE</h2>
+            <p class="sub-message">
+                인간이란 존재가 단순한 지구 생명체가 아닌,
+                <span class="highlight-gold">별의 내부와 초신성 폭발에서 태어난 원소들로 이루어진 존재</span>라는 사실을 시각적으로 담아낸 티셔츠입니다.
+            </p>
+
+            <!-- 1 -->
+            <div class="stage-box">
+                <h3>1. 별의 연금술</h3>
+                <p>
+                    빅뱅 이후 우주에 풍부했던 것은 거의 <span class="highlight-cyan">수소와 헬륨</span>뿐이었습니다.
+                    그 후 수십억 년 동안 별의 핵에서 일어난 핵융합이
+                    <span class="highlight-orange">탄소, 산소, 질소, 규소, 철</span>과 같은 무거운 원소들을 만들어 냈습니다.
+                </p>
+                <p>
+                    티셔츠 중앙에서 폭발하듯 빛나는 영역은 이러한
+                    <span class="highlight-gold">별의 핵융합과 에너지 분출</span>을 형상화한 것으로,
+                    우리 몸을 이루는 원소들이 모두 이 과정을 거쳐 탄생했다는 내용을 담아냅니다.
+                </p>
+            </div>
+
+            <!-- 2 -->
+            <div class="stage-box">
+                <h3>2. 초신성에서 태어난 무거운 원소들</h3>
+                <p>
+                    별이 생애 마지막에 이르면 중심부가 붕괴하며 거대한 초신성 폭발이 일어나고,
+                    그 안에서 <span class="highlight-gold">금, 우라늄</span>처럼 철보다 무거운 원소들이 한순간에 쏟아져 나옵니다.
+                </p>
+                <p>
+                    티셔츠 상단의 폭발과 머리 위를 감싸는 빛의 고리는 이러한
+                    <span class="highlight-orange">초신성의 거대한 에너지</span>와,
+                    우주 공간으로 흩어지는 <span class="highlight-cyan">무거운 원소의 파동</span>을 표현합니다.
+                    이러한 폭발이 없었다면 우리 몸속 금속 원소들은 존재할 수 없었을 것입니다.
+                </p>
+            </div>
+
+            <!-- 3 -->
+            <div class="stage-box">
+                <h3>3. 우리는 우주의 원소로 이루어진 존재</h3>
+                <p>
+                    인체를 이루는 주요 성분은 <span class="highlight-cyan">산소, 탄소, 수소, 질소</span>이며,
+                    뼈와 혈액에는 <span class="highlight-gold">칼슘과 철</span>이 중요한 역할을 합니다.
+                    이 모든 원소는 별의 내부와 초신성에서 만들어져 우주 공간으로 흩어진 뒤,
+                    다시 행성과 생명체로 재조립된 결과입니다.
+                </p>
+                <p>
+                    티셔츠 속 인물 실루엣을 감싸는 궤도와 원소 표시는
+                    <span class="highlight-blue">원소 주기율표와 항성 진화</span>를 시각적으로 연결하며,
+                    우리가 곧 <span class="highlight-gold">우주 그 자체의 일부</span>임을 강조합니다.
+                </p>
+            </div>
+
+            <!-- 메인 슬로건 -->
+            <p class="final-slogan">
+                이 옷을 통해 우리가 별의 내부에서 태어난 원소들로 이루어진 존재임을 기억해보세요.
+            </p>
+        </div>
+    </div>
+</body>
+</html

@@ -1,0 +1,207 @@
+/* 기본 스타일 초기화 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Orbitron', sans-serif;
+    color: #f2f2ff;
+    line-height: 1.7;
+    font-size: 16px;
+
+    /* ✨ 깊고 화려한 우주 배경 (총 4겹) ✨ */
+    background-image:
+        radial-gradient(circle at 10% 20%, rgba(140, 90, 255, 0.35) 0, transparent 55%),
+        radial-gradient(circle at 80% 80%, rgba(255, 90, 190, 0.30) 0, transparent 60%),
+        linear-gradient(140deg, rgba(3, 5, 25, 0.95), rgba(4, 2, 35, 0.98)),
+        url('https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-color: #050519;
+}
+
+/* 헤더 */
+.main-header {
+    text-align: center;
+    padding: 70px 20px;
+    background: rgba(26, 15, 48, 0.85);
+    border-bottom: 3px solid #6a059b;
+}
+
+.main-header h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 3.8em;
+    font-weight: 900;
+    color: #ffffff;
+    text-shadow: 0 0 25px rgba(255, 255, 255, 0.9);
+    margin-bottom: 15px;
+}
+
+.main-header p {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.4em;
+    color: #eaeaff;
+}
+
+/* 상품 그리드 */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    padding: 50px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+@media (max-width: 850px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+        padding: 30px;
+    }
+}
+
+/* 상품 링크 */
+.product-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 상품 카드 */
+.product-card {
+    background-color: rgba(26, 26, 46, 0.92);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #3d3a6e;
+    text-align: center;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 45px rgba(106, 5, 155, 0.5);
+}
+
+.product-card h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.product-card .description,
+.product-card .subtitle {
+    color: #d9d9ff;
+    margin-bottom: 20px;
+}
+
+.product-card .price {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #8affc8;
+    margin-bottom: 25px;
+}
+
+/* 상품별 왼쪽 라인 */
+.stardust-born-tee { border-left: 5px solid #ffcc00; }
+.stellar-chronos-mug { border-left: 5px solid #a46dff; }
+.nebula            { border-left: 5px solid #ff00ff; }
+.blackhole         { border-left: 5px solid #aaaaaa; }
+
+/* ★★★★★ 이미지 박스 크기 완전 통일 ★★★★★ */
+.media-container {
+    position: relative;
+    width: 100%;
+    height: 260px;     /* ← 네 상품 모두 이 크기로 통일 */
+    margin: 15px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(164, 109, 255, 0.4);
+}
+
+.preview-img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    display: block;
+    transition: filter 0.3s;
+}
+
+/* 정보 버튼 & 재생 버튼 */
+.info-button,
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(106, 5, 155, 0.8);
+    color: #ffffff;
+    font-size: 2.5em;
+    padding: 10px 18px;
+    border-radius: 50%;
+    z-index: 10;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.info-button { font-family: 'Cinzel', serif; }
+
+.media-container:hover .info-button,
+.media-container:hover .play-button {
+    background-color: #ffcc00;
+    color: #0d0d1a;
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.media-container:hover .preview-img {
+    filter: brightness(0.8);
+}
+
+/* 구매 버튼 */
+.product-card button {
+    background-color: #6a059b;
+    color: #ffffff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.product-card button:hover {
+    background-color: #8c2bd9;
+    transform: scale(1.05);
+}
+
+/* 푸터 */
+.main-footer {
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+    border-top: 1px solid #2a2a4a;
+    color: #b8b8d0;
+    font-size: 0.9em;
+}
+
+/* 팝업 닫기 버튼 */
+.close-button {
+    color: #f0f0ff;
+    float: right;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.close-button:hover {
+    color: #ffcc00;
+}

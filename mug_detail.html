@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Chronos Mug 상세</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Rajdhani:wght@400;600;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* 기본 스타일 */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background-color: #0d0d1a;
+            color: #e0e0f0;
+            line-height: 1.7;
+            font-size: 16px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* 헤더 */
+        .header-link {
+            display: inline-block;
+            margin-bottom: 30px;
+            padding: 10px 20px;
+            background-color: #2a2a4a;
+            border-radius: 8px;
+            color: #a46dff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .header-link:hover {
+            background-color: #6a059b;
+            color: #ffcc00;
+        }
+
+        /* 컨테이너 */
+        .detail-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #1a1a2e;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 50px rgba(164,109,255,0.6);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .media-section { flex: 1 1 45%; min-width: 300px; }
+        .info-section  { flex: 1 1 45%; min-width: 300px; text-align: left; }
+
+        /* 제목 */
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.8em;
+            color: #f7e8a9;
+            text-shadow: 0 0 10px rgba(247,232,169,0.5);
+            margin-bottom: 15px;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* 영상 */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 75%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+        .video-wrapper video {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            border-radius: 10px;
+        }
+
+        /* 섹션 */
+        .stage-title {
+            color: #a46dff;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #3d3a6e;
+            padding-bottom: 5px;
+        }
+
+        .stage-box {
+            background-color: #2a2a4a;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            transition: 0.3s;
+        }
+        .stage-box:hover { background-color: #3a3a5a; }
+
+        .stage-box h3 { font-size: 1.2em; margin-bottom: 8px; }
+
+        /* 강조 색 */
+        .cold-stage h3 { color: #00ffff; }
+        .hot-stage h3  { color: #ff9900; }
+        .highlight-gold   { color: #ffdd88; font-weight: 700; }
+        .highlight-cyan   { color: #7fffe0; font-weight: 700; }
+        .highlight-purple { color: #c692ff; font-weight: 700; }
+        .highlight-orange { color: #ffb36b; font-weight: 700; }
+
+        /* 마지막 문구 */
+        .final-slogan {
+            font-family: 'Cinzel', serif;
+            font-size: 1.7em;
+            font-weight: 700;
+            color: #5dcf8e;
+            text-shadow: 0 0 10px rgba(93,207,142,0.5);
+            margin-top: 30px;
+            display: block;
+            text-align: center;
+        }
+
+        /* 버튼 */
+        .buy-button {
+            width: 100%;
+            background-color: #5dcf8e;
+            color: #0d0d1a;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 1.2em;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .buy-button:hover { background-color: #7fffe0; }
+
+        /* 반응형 */
+        @media (max-width: 768px) {
+            .detail-container { flex-direction: column; padding: 20px; }
+            .media-section, .info-section { min-width: 100%; }
+            h1 { font-size: 2em; }
+        }
+    </style>
+</head>
+
+<body>
+    <a href="index.html" class="header-link"><i class="fas fa-home"></i> Star Dust Shop 메인으로 돌아가기</a>
+    
+    <div class="detail-container">
+        <h1>Stellar Chronos Mug</h1>
+
+        <!-- 영상 -->
+        <div class="media-section">
+            <div class="video-wrapper">
+                <video src="머그컵_디자인_영상_요청.mp4" controls autoplay muted loop playsinline></video>
+            </div>
+            <p style="color:#ffcc00; font-style:italic; font-size:0.9em;">
+                *영상이 자동 재생되지 않을 경우, 플레이 버튼을 눌러주세요.
+            </p>
+            <button class="buy-button">Stellar Chronos Mug ₩ 35,000 구매하기</button>
+        </div>
+
+        <!-- 텍스트 -->
+        <div class="info-section">
+            <h2 class="stage-title"><i class="fas fa-thermometer-half"></i> 우주적 드라마, 온도에 담기다</h2>
+
+            <p style="margin-bottom:20px; color:#c9c4d4;">
+                이 머그컵은 단순히 <span class="highlight-gold">보온력이 강한 컵</span>이 아니라  
+                <span class="highlight-cyan">별이 탄생하는 실제 물리적 과정</span>을  
+                <span class="highlight-purple">온도 변화</span>로 표현한 작은 우주 실험 장치입니다.
+            </p>
+
+            <!-- 성운 -->
+            <div class="stage-box cold-stage">
+                <h3><i class="fas fa-snowflake"></i> 1. 차가울 때 — 성운 단계</h3>
+                <p>
+                    차가운 상태의 디자인은 별이 태어나기 이전인
+                    <span class="highlight-purple">성운 단계</span>의 모습을 담고 있으며,
+                    보라·파란 계열의 흐릿한 가스는
+                    <span class="highlight-cyan">수소·헬륨으로 가득한 성간물질</span>을 나타냅니다.
+                    점점이 박힌 작은 빛들은 성운 내부에서 서서히 태어나는
+                    <span class="highlight-gold">원시별들</span>을 의미하며,
+                    전체적으로 어둡고 차분한 톤은 에너지가 거의 방출되지 않은
+                    <span class="highlight-orange">별 탄생의 준비 단계</span>를 보여줍니다.
+                </p>
+            </div>
+
+            <!-- 주계열성 -->
+            <div class="stage-box hot-stage">
+                <h3><i class="fas fa-sun"></i> 2. 뜨거울 때 — 주계열성 단계</h3>
+                <p>
+                    따뜻한 음료를 담는 순간 컵의 표면은 급격히 밝아지며
+                    별이 <span class="highlight-gold">핵융합을 시작한 뒤 스스로 빛을 내기 시작하는 순간</span>을 재현합니다.
+                    중심부의 강렬한 발광은
+                    <span class="highlight-cyan">양성자-양성자 핵융합</span>이 폭발적으로 시작되는 시점을 나타내며,
+                    밝은 황금빛은 <span class="highlight-gold">광구가 형성되어 ‘별의 표면’이 완성되는 과정</span>을 보여줍니다.
+                    주변부의 빛의 흐름은
+                    <span class="highlight-orange">에너지 대류와 플라스마 흐름</span>을 시각화한 것이며,
+                    뜨거운 액체를 담을 때 태양과 같은 별이 유지하는 안정적인
+                    <span class="highlight-purple">주계열성 단계</span>를 보실 수 있습니다.
+                </p>
+            </div>
+
+            <!-- 마지막 문구 -->
+            <span class="final-slogan">
+                머그컵을 통해 <span class="highlight-gold">따뜻함과 차가움의 변화</span> 속에서  
+                우주가 어떻게 별을 만들고,  
+                그 별이 다시 <span class="highlight-gold">우리를 구성하는 원소</span>가 되는지 알아보세요.
+            </span>
+        </div>
+    </div>
+</body>
+</html>
